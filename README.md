@@ -58,8 +58,4 @@ Guarded by `EE_MAGIC` (`0x64`):
 | `124` (`EE_PAINT`) | 540 bytes | Packed 30x36 paint canvas |
 | `664` (`EE_CONT`) | 3 x 22 bytes | Contact names and numbers |
 
-## Known Gaps in Pasted Snippet
-
-- The file is truncated inside `SUB_PIN` (`savePi...`).
-- `newPinBuf` is not visibly written during `SUB_PIN` digit presses, so verify PIN entry populates `newPinBuf` before saving.
-- `setup()` and `loop()` are outside the pasted excerpt.
+- **VERY IMPORTANT:** For the first time you will be locked with a keypad. If you never changed the pin in `HOME/SET/PIN` then the default in would be `1234`.
